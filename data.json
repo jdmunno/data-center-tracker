@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "note": "Data for the US AI Data Center Tracker at energyriskengineering.com/data-center-tracker. Edit this file to update the live page.",
  "projects": [
   {
@@ -14,7 +14,7 @@
    "lat": 32.5,
    "lon": -99.78,
    "status": "Partially operational",
-   "status_note": "All eight buildings are topped out. Buildings 1-2 have run since late 2025, about six had been handed to OpenAI by late September 2026, and the last four are expected fully running around November 2026.",
+   "status_note": "All eight buildings are topped out. Buildings 1-2 have run since late 2025, and Oracle said on Sep. 10, 2026 that six of eight buildings (618 MW, about 75% of capacity) had been delivered. Epoch AI's Nov. 1, 2026 entry now lists the campus as operational at 824 MW, but only as an estimate extrapolated from earlier buildings; Oracle has given no date for buildings 7-8 and no confirmation that the campus is complete has been found.",
    "planned_mw": 1200,
    "online_mw": 421,
    "first_power": "2025-Q3",
@@ -27,8 +27,8 @@
    "water_source": "Not disclosed (closed loop, zero evaporative use claimed)",
    "est_cost_busd": 15,
    "cost_note": "$15B Crusoe/Blue Owl JV for the 1.2 GW campus. Epoch AI puts it near $31.9B including IT hardware. 1.2 GW is facility power; online MW is Epoch's IT estimate.",
-   "next_milestone": "Buildings 5-8 fully operational (campus complete)",
-   "next_milestone_date": "2026-11",
+   "next_milestone": "Confirmation that buildings 7-8 are delivered (campus complete)",
+   "next_milestone_date": "2026-12",
    "key_risks": "A planned expansion past 1.2 GW was dropped amid financing problems and shifting OpenAI demand; Microsoft took the adjacent 900 MW. Full output depends on the onsite gas plant and new substation.",
    "sources": [
     "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
@@ -36,7 +36,7 @@
     "https://w.media/microsoft-to-add-900-mw-to-ai-campus-in-abilene-texas/",
     "https://www.tomshardware.com/tech-industry/oracle-and-openai-scrap-planned-600mw-abilene-expansion"
    ],
-   "as_of": "2026-10-05"
+   "as_of": "2026-11-01"
   },
   {
    "id": "stargate-shackelford-frontier",
@@ -86,10 +86,10 @@
    "lat": 30.96,
    "lon": -96.93,
    "status": "Under construction",
-   "status_note": "The first-phase building (548,950 sq ft, four data halls) topped out in March 2026 and state filings show completion around October 2026. No capacity confirmed online yet.",
+   "status_note": "SB Energy's Nov. 19, 2026 S-1 amendment (IPO filing) describes two buildings of about 650,000 sq ft each near Burlington: Building 1 at about 308 MW and Building 2 at about 445 MW (753 MW combined), both in vertical construction since an April 2026 notice to proceed and leased to an OpenAI affiliate for 15 years. Building 1's first phase is expected in 2027, Building 2's in 2028, with both complete in 2028; no SB Energy data center capacity is yet operating. Phased power is planned at about 660 MW initially (Orion 1-3 tranches from August 2026 to February 2027, partly tied to the Ben Milam 2 and 3 solar projects). The filing says the campus needs no county zoning and holds the county development permit and Army Corps approval. If delivery slips substantially, the tenant can buy the buildings at fair market value, and the deadlines are not extended for utility delays.",
    "planned_mw": 1200,
    "online_mw": 0,
-   "first_power": "2026-Q4",
+   "first_power": "2027",
    "full_build": "2028",
    "power_source": "SB Energy-funded new generation and storage (type not disclosed) plus ERCOT grid",
    "utility": "ERCOT (utility not disclosed)",
@@ -99,15 +99,16 @@
    "water_source": "Not disclosed (designed to minimize water use)",
    "est_cost_busd": 3,
    "cost_note": "$3B is SB Energy's earlier campus plan; the phase-1 TDLR filing is about $470M. Epoch projects about $32.5B with IT. 1.2 GW is OpenAI's lease figure.",
-   "next_milestone": "Phase-1 building completion per TDLR filing",
-   "next_milestone_date": "2026-10",
-   "key_risks": "Power supply plan not public; execution depends on SoftBank/SB Energy financing and a new fast-build modular approach.",
+   "next_milestone": "Building 1 first phase delivery",
+   "next_milestone_date": "2027",
+   "key_risks": "Delivery deadlines are not extended for utility delays, and substantial lateness lets the OpenAI affiliate buy the buildings at fair market value. Power depends on phased new SB Energy supply; SB Energy is still pre-IPO and has no operating data center capacity.",
    "sources": [
+    "https://milamcountyinsider.com/news/sb-energy-ipo-filing-milam-county-stargate-details/",
     "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-milam",
     "https://www.datacenterdynamics.com/en/news/openai-stargates-milam-texas-freebird-data-center-to-span-548950-sq-ft-in-first-phase/",
     "https://www.datacenterdynamics.com/en/news/softbanks-sb-energy-to-build-and-operate-openais-12gw-stargate-data-center-in-milam-county-texas/"
    ],
-   "as_of": "2026-10-05"
+   "as_of": "2026-11-26"
   },
   {
    "id": "stargate-lordstown",
@@ -156,7 +157,7 @@
    "lat": 31.85,
    "lon": -106.72,
    "status": "Under construction",
-   "status_note": "Buildings already erected still lack permanent power. The Dec. 7 hearing on the fuel-cell microgrid air permit was vacated with no new date after Yucca Growth waived the Nov. 23 decision deadline; the hearing officer will reschedule only after NMED's Air Quality Bureau files its recommendation. Dona Ana County voted Nov. 10 to send a second breach notice in a month, this time over missing industrial-revenue-bond jobs reports. On Nov. 19 the Center for Biological Diversity sued the State Engineer in Santa Fe district court, seeking to halt construction water use under the sod-farm water right. Oracle's September force majeure notice, tied to the air permit delay, remains in the background, and Governor-elect Haaland has pledged a day-one executive order pausing large data center development.",
+   "status_note": "Buildings already erected still lack permanent power. At a Dec. 1, 2026 work session Oracle presented a revised community benefits agreement to Dona Ana County commissioners built around an El Paso Electric grid tie-in for late-stage construction, commissioning and emergency backup (first floated Oct. 13), with Oracle paying project-related grid and energy costs, bill credits for EPE customers in New Mexico, $20M for water infrastructure and $7M for Sunland Park healthcare; commissioners raised concerns and a vote on the tie-in is set for Dec. 8. The Dec. 7 air permit hearing for the fuel-cell microgrid was vacated with no new date after Yucca Growth waived the Nov. 23 decision deadline. The county has issued two IRB breach notices (power plan, jobs reports), and the Center for Biological Diversity sued the State Engineer on Nov. 19 over construction water use. Oracle's September force majeure notice remains in the background, and Governor-elect Haaland has pledged a day-one executive order pausing large data center development.",
    "planned_mw": 2450,
    "online_mw": 0,
    "first_power": "2028",
@@ -169,16 +170,16 @@
    "water_source": "Non-potable industrial well water (purchased farm water rights)",
    "est_cost_busd": 165,
    "cost_note": "$165B is the developers' full-buildout estimate and county IRB authorization. 2.45 GW is campus design draw.",
-   "next_milestone": "NMED Air Quality Bureau recommendation, then rescheduling of the microgrid air permit hearing",
-   "next_milestone_date": null,
+   "next_milestone": "County commission vote on El Paso Electric tie-in / amended community benefits agreement",
+   "next_milestone_date": "2026-12-08",
    "key_risks": "Contested microgrid air permit with no hearing date or decision deadline; Oracle's force majeure notice tied to that delay. Governor-elect Haaland plans a day-one executive order pausing large data center development. The county has issued two IRB breach notices (power plan, jobs reports). New district-court suit challenging the construction water right. Also the State Land Office pipeline right-of-way denial, the pending FERC Green Chile authorization that the state AG has challenged, litigation over county bonds and incentives, and strong local opposition.",
    "sources": [
+    "https://www.krwg.org/krwg-news/2026-12-01/oracle-presents-new-project-jupiter-community-benefits-agreement",
     "https://www.western-water.com/2026/11/20/lawsuit-challenges-water-use-at-project-jupiter-data-center/",
     "https://www.newsradiokkob.com/2026/11/18/project-jupiter-faces-delays-and-contract-dispute-in-southern-new-mexico/",
-    "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572",
-    "https://kfoxtv.com/news/local/project-jupiter-air-permit-hearing-postponed-no-new-date-set"
+    "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572"
    ],
-   "as_of": "2026-11-20"
+   "as_of": "2026-12-01"
   },
   {
    "id": "stargate-saline-township",
@@ -192,7 +193,7 @@
    "lat": 42.16,
    "lon": -83.85,
    "status": "Under construction",
-   "status_note": "All three 550,000 sq ft buildings are under construction, with completion targeted for late 2027 and operations in early 2028. On Nov. 11, 2026 the township board voted 5-0, after two public hearings, to reaffirm its October 2025 creation of the industrial development district and its July 2026 approval of Oracle's industrial facilities tax-exemption application, responding to claims that the district was never properly established before the application was filed. The paperwork now goes to the Michigan State Tax Commission, which has final say; Oracle's application was not on the commission's Nov. 17 agenda and its last scheduled 2026 meeting is Dec. 15.",
+   "status_note": "All three 550,000 sq ft buildings are under construction, with completion targeted for late 2027 and operations in early 2028. On Nov. 11, 2026 the township board voted 5-0, after two public hearings, to reaffirm its October 2025 creation of the industrial development district and its July 2026 approval of Oracle's industrial facilities tax-exemption application; the Michigan State Tax Commission has final say, and its last scheduled 2026 meeting is Dec. 15. On Nov. 30, 2026 EGLE issued the NPDES permit (MI0060445, effective Dec. 1, expiring Oct. 1, 2030) for the on-site plant that will discharge treated employee sanitary wastewater to the Saline River, halving the draft phosphorus limit to 0.1 mg/L; spent cooling fluid must be hauled off-site, and the project engineer said no discharge was planned within 60 days of Nov. 19.",
    "planned_mw": 1400,
    "online_mw": 0,
    "first_power": "2027",
@@ -209,12 +210,12 @@
    "next_milestone_date": "2026-12-15",
    "key_risks": "AG and environmental groups are appealing the MPSC's approval of the DTE contracts; local opposition after a consent judgment overrode the township's rezoning denial; possible repeal of Michigan's data-center tax break.",
    "sources": [
+    "https://thesuntimesnews.com/state-approves-saline-data-center-wastewater-permit-tightens-phosphorus-limit/",
     "https://thesuntimesnews.com/saline-township-reaffirms-oracle-tax-exemption-approval-amid-legal-questions/",
     "https://michiganadvance.com/2026/08/10/nessel-and-environmental-groups-file-initial-arguments-in-appeal-of-dte-saline-data-center-contract/",
-    "https://spectrumlocalnews.com/mi/michigan/news/2026/08/02/related-digital-saline-township-data-center-construction-progress",
-    "https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/"
+    "https://spectrumlocalnews.com/mi/michigan/news/2026/08/02/related-digital-saline-township-data-center-construction-progress"
    ],
-   "as_of": "2026-11-12"
+   "as_of": "2026-12-01"
   },
   {
    "id": "stargate-port-washington-lighthouse",
@@ -228,7 +229,7 @@
    "lat": 43.39,
    "lon": -87.91,
    "status": "Under construction",
-   "status_note": "Four roughly 550,000 sq ft buildings are under construction, but the campus cannot run until a new ATC transmission line is approved; the PSC found ATC's September refiling incomplete in October and asked for more information. On Nov. 5, 2026 the PSC approved a roughly 7 percent We Energies electric rate increase spread over 2027-2028, well below the utility's request, and the commission has already ordered that the cost of new generation for data centers be assigned to large data center customers rather than other ratepayers. Oracle's October agreement to subscribe to a share of Point Beach nuclear output, which We Energies estimates would save other ratepayers about $300 million in fuel costs over five years, is still awaiting PSC approval.",
+   "status_note": "Four roughly 550,000 sq ft buildings are under construction, but the campus cannot run until a new ATC transmission system is approved. After the PSC dismissed ATC's earlier application, ATC's September refiling (found incomplete by the PSC in October) favors an alternate route using existing corridors; ATC puts the cost at $2.5-2.7 billion, almost all paid by Vantage, and says PSC approval could take until late 2027, followed by about 17 months of construction. On Nov. 5, 2026 the PSC approved a roughly 7 percent We Energies rate increase over 2027-2028 and has ordered that the cost of new generation for data centers be assigned to large data center customers. Oracle's October agreement to subscribe to a share of Point Beach nuclear output is still awaiting PSC approval.",
    "planned_mw": 902,
    "online_mw": 0,
    "first_power": "2028",
@@ -241,16 +242,16 @@
    "water_source": "Municipal (new city water main)",
    "est_cost_busd": 15,
    "cost_note": "$15B+ Vantage campus figure, excluding the $1.3-2B+ ATC transmission project. Other sources cite a 1.3 GW grid request.",
-   "next_milestone": "PSC review of refiled ATC transmission application; ruling on Point Beach nuclear deal",
+   "next_milestone": "PSC decision on ATC transmission application (could take until late 2027)",
    "next_milestone_date": "2027-03",
    "key_risks": "Transmission delay: the PSC has found ATC's revised application incomplete, and an analyst projects meaningful load no earlier than mid-to-late 2028. Pending PSC approval of the Point Beach nuclear subscription; PSC credit-rating collateral rules; resident opposition over transmission costs and noise. The DNR permit lawsuit was settled Oct 19, 2026.",
    "sources": [
+    "https://www.ozaukeepress.com/content/county-reaffirms-stand-power-line-route",
     "https://wisconsinwatch.org/2026/11/wisconsin-we-energies-customers-another-rate-hike-but-smaller-public-service-commission-regulators-utility/",
     "https://www.gmtoday.com/daily_news/news/psc-deems-atc-s-revised-application-incomplete/article_62fcb757-8dee-53b6-92dd-093556ca8e21.html",
-    "https://wisconsinexaminer.com/2026/10/19/wisconsin-dnr-to-assess-data-center-environmental-impacts-as-part-of-settlement-agreement/",
-    "https://civicmedia.us/news/2026/10/02/we-energies-strikes-deal-to-power-oracle-data-center-with-nuclear-energy"
+    "https://wisconsinexaminer.com/2026/10/19/wisconsin-dnr-to-assess-data-center-environmental-impacts-as-part-of-settlement-agreement/"
    ],
-   "as_of": "2026-11-06"
+   "as_of": "2026-12-02"
   },
   {
    "id": "meta-hyperion",
@@ -264,7 +265,7 @@
    "lat": 32.477,
    "lon": -91.632,
    "status": "Under construction",
-   "status_note": "Construction is under way on the Richland Parish campus, with no power energized yet. Entergy's Nov. 12, 2026 quarterly filing shows the Waterford 5 plant serving Meta has risen to about $1.76B, roughly 63% above its original estimate, lifting the three-plant Laidley package to about $4.36B; Entergy had secured only 41 of about 320 transmission right-of-way tracts. Entergy still plans to seek PSC approval of seven more gas plants in December under the fast-track \"Lightning Directive,\" which three groups asked a state court on Nov. 9 to void. Protesters in Baton Rouge urged the PSC to reject the plan, and the vote is expected in December (earlier reporting pointed to the Dec. 10 meeting).",
+   "status_note": "Construction is under way on the Richland Parish campus, with no power energized yet. Entergy's Nov. 12, 2026 quarterly filing shows the Waterford 5 plant serving Meta has risen to about $1.76B, roughly 63% above its original estimate, lifting the three-plant Laidley package to about $4.36B; Entergy had secured only 41 of about 320 transmission right-of-way tracts. The PSC is now scheduled to vote Dec. 16 on Entergy's request for seven more gas plants and related lines under the fast-track \"Lightning Directive.\" On Dec. 2 the three groups suing over the directive asked the 19th Judicial District Court for a preliminary injunction to stop the commission from applying it while the case is decided, and requested a hearing on Dec. 10, 11 or 14.",
    "planned_mw": 5000,
    "online_mw": 0,
    "first_power": "2028",
@@ -277,16 +278,16 @@
    "water_source": "Not disclosed (Meta pledges 100% local watershed replenishment)",
    "est_cost_busd": 50,
    "cost_note": "Meta's July 2026 figure of more than $50B (was $10B at groundbreaking, about $27B in the Blue Owl JV). Utility-side costs are separate: Entergy's Nov. 2026 report puts the three approved plants plus the Mount Olive-Sarepta line at about $4.36B, up from about $3.96B. 5,000 MW is Meta's stated compute target; Epoch counts about 1,632 MW of IT by 2028.",
-   "next_milestone": "PSC action on seven more Entergy gas plants at its Dec. 10 meeting",
-   "next_milestone_date": "2026-12-10",
+   "next_milestone": "PSC vote on seven more Entergy gas plants (Dec. 16); possible court hearing on injunction to block it",
+   "next_milestone_date": "2026-12-16",
    "key_risks": "Relies on regulators approving 7 more Entergy gas plants; a PSC commissioner warns of stranded costs. Cost overruns are already showing on the first gas plant (Waterford 5 up about 63%). Scrutiny of off-balance-sheet bond financing and fast-track approvals. Advocacy groups are asking a state court to void the PSC's fast-track \"Lightning Directive\", and slow land acquisition for the 500 kV line (about 13% of tracts secured, with expropriation suits filed) could delay power delivery.",
    "sources": [
+    "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants",
     "https://www.wwno.org/investigations/2026-11-19/entergys-meta-gas-plant-costs-soar-as-utility-seeks-approval-for-seven-more",
     "https://www.wwno.org/economy/2026-11-09/entergy-wants-their-land-for-metas-power-lines-theyre-suing-the-regulators-approving-them",
-    "https://www.wrkf.org/2026-07-14/meta-is-investing-40b-more-to-expand-richland-parish-data-center-project",
-    "https://epoch.ai/data/ai-data-centers/directory/meta-hyperion"
+    "https://www.wrkf.org/2026-07-14/meta-is-investing-40b-more-to-expand-richland-parish-data-center-project"
    ],
-   "as_of": "2026-11-19"
+   "as_of": "2026-12-02"
   },
   {
    "id": "meta-prometheus",
@@ -300,7 +301,7 @@
    "lat": 40.08,
    "lon": -82.75,
    "status": "Partially operational",
-   "status_note": "Meta says the first phase of the Prometheus AI cluster is complete and has been used to train its Muse models. The site mixes free-air halls, rapid-deployment structures, leased space and a purpose-built liquid-cooled AI building. Williams is finishing two behind-the-meter gas plants, and a further 500 MW gas plant (Neo) is still before the Ohio Power Siting Board. On Nov. 23, 2026 the Licking County Planning Commission unanimously approved, with 14 conditions, Meta affiliate Sidecat's preliminary site plan for a 620,000 sq ft data center on a 350-acre Jersey Township site next to the proposed Neo plant; Jersey Township trustees still have to review it and a traffic study is pending.",
+   "status_note": "Meta says the first phase of the Prometheus AI cluster is complete and has been used to train its Muse models. The site mixes free-air halls, rapid-deployment structures, leased space and a purpose-built liquid-cooled AI building. Williams is finishing two behind-the-meter gas plants, and a further 500 MW gas plant (Neo) is still before the Ohio Power Siting Board; Ohio EPA has a draft air permit (P0140740) for Neo out for comment, with a public hearing Dec. 17 in Pataskala and comments due Dec. 20. On Nov. 23, 2026 the Licking County Planning Commission unanimously approved, with 14 conditions, Meta affiliate Sidecat's preliminary site plan for a 620,000 sq ft data center on a 350-acre Jersey Township site next to the proposed Neo plant; Jersey Township trustees still have to review it and a traffic study is pending.",
    "planned_mw": 1022,
    "online_mw": 471,
    "first_power": "2025-Q3",
@@ -317,12 +318,12 @@
    "next_milestone_date": "2026-11",
    "key_risks": "Growth depends on on-time Williams gas plants; the AEP grid feed is temporary with an 85% minimum-demand charge; onsite gas emissions draw scrutiny.",
    "sources": [
+    "https://www.thereportingproject.org/new-albany-residents-ask-the-epa-questions-about-data-center-power-plants-and-get-no-answers-at-hearing/",
     "https://www.thereportingproject.org/licking-county-planning-commission-approves-site-plan-for-meta-data-center-in-jersey-township/",
     "https://www.yahoo.com/news/articles/planning-commission-reviewing-meta-data-151838396.html",
-    "https://www.storagereview.com/news/meta-prometheus-gigawatt-supercluster-1-million-gpus-gb200-gb300-nvl72",
-    "https://freepress.org/article/tell-ohio-power-siting-board-don-t-give-meta-another-polluting-gas-plant"
+    "https://www.storagereview.com/news/meta-prometheus-gigawatt-supercluster-1-million-gpus-gb200-gb300-nvl72"
    ],
-   "as_of": "2026-11-23"
+   "as_of": "2026-12-02"
   },
   {
    "id": "meta-el-paso",
@@ -336,7 +337,7 @@
    "lat": 31.95,
    "lon": -106.37,
    "status": "Under construction",
-   "status_note": "Construction continues on the 1 GW campus in Northeast El Paso, with a majority stake sold to BlackRock in July 2026. Two Texas administrative law judges recommended in September that the dedicated 366 MW McCloud gas plant be approved only if other customers are shielded from its costs; a PUCT final order was expected by Dec. 7, 2026, and none had been reported as of Nov. 27. On Nov. 24 Meta pledged $53 million for El Paso Electric bill relief and weatherization ($15M now and $2M a year for 19 years via the Bright Hearts Fund), and officials said Meta will pay the full cost of its energy and infrastructure improvements.",
+   "status_note": "Construction continues on the 1 GW, 11-building campus in Northeast El Paso, majority-owned by BlackRock since July 2026. On Dec. 3, 2026 the PUCT unanimously approved El Paso Electric's 366 MW McCloud plant (813 gas-fueled modular generators on 31 acres next to the campus, about $500M+, built by Enchanted Rock) with customer protections: Meta bears construction and operating costs until the plant is tied to EPE's grid (possibly within five years), and EPE cannot put McCloud in rates unless a rate case shows the grid needs it. Construction is projected at about 10 months. EPE plans to supply an initial 220 MW from existing resources; McCloud covers only part of the eventual 1 GW need. In November Meta pledged $53M for EPE bill relief and weatherization.",
    "planned_mw": 1000,
    "online_mw": 0,
    "first_power": "2028",
@@ -349,16 +350,16 @@
    "water_source": "Not disclosed",
    "est_cost_busd": 14,
    "cost_note": "Total development cost in the July 2026 BlackRock JV announcement (was $1.5B, then $10B+). The gas plant is a separate ~$0.5B.",
-   "next_milestone": "PUCT final order on the McCloud gas plant certificate",
-   "next_milestone_date": "2026-12",
-   "key_risks": "PUCT could deny or restrict the gas plant; the City of El Paso and over 1,000 residents oppose it. Texas's Sept 2026 pause on TCEQ data-center permits adds uncertainty.",
+   "next_milestone": "Construction of the McCloud plant (about 10 months)",
+   "next_milestone_date": "2027",
+   "key_risks": "The PUCT order itself flags that a large fleet of modular generators has no track record serving a near-constant load, so McCloud may not reliably supply the campus. McCloud covers only part of the eventual 1 GW load. The City of El Paso, neighborhood groups and local legislators opposed the plant. Texas's data-center permitting climate (ERCOT audit, Governor-elect Hinojosa's pledged moratorium) adds uncertainty.",
    "sources": [
+    "https://www.yahoo.com/news/us/articles/texas-oks-meta-power-plant-230133774.html",
     "https://www.yahoo.com/news/articles/meta-donates-53-million-el-171751961.html",
     "https://www.ktsm.com/news/el-paso-epe-meta-plant/amp/",
-    "https://insideclimatenews.org/news/24092026/el-paso-electric-only-considered-gas-to-power-meta-data-center/",
-    "https://w.media/meta-hands-blackrock-majority-stake-in-1-gw-el-paso-data-center/"
+    "https://insideclimatenews.org/news/24092026/el-paso-electric-only-considered-gas-to-power-meta-data-center/"
    ],
-   "as_of": "2026-11-24"
+   "as_of": "2026-12-03"
   },
   {
    "id": "meta-lebanon-in",
@@ -442,7 +443,7 @@
    "lat": 34.995,
    "lon": -90.03,
    "status": "Partially operational",
-   "status_note": "Two large clusters on Tulane Road run close to 1 GW, powered by temporary gas turbines in Southaven, MS, until a permitted 1.2 GW plant is built. Two more Colossus 2 sites in Southaven, Gun Range and Spam, were expected online in November and December. At the close of a Nov. 9-10 evidentiary hearing, Mississippi's Environmental Quality Permit Board voted 6-1 to uphold the March air permit for 41 permanent turbines; the challengers may still go to court. On Nov. 14 roughly 5,000-6,000 gallons of propylene glycol leaked from a storage tank at an xAI Southaven facility into a drainage ditch and was being cleaned up under MDEQ oversight. A federal judge let the NAACP's Clean Air Act suit proceed on Oct. 30, and DeSoto County supervisors have pressed SpaceXAI to raise its buyout offers for 400+ nearby homes.",
+   "status_note": "Two large clusters on Tulane Road (MACROHARD and Minihard) run close to 1 GW. On Nov. 28, 2026 Musk and TVA said the campus had been tied into the TVA grid, which Musk said would add almost a gigawatt; the temporary Southaven turbine fleet is being cut back from 45 running on Nov. 30 to 21 by early December and 12 by the end of December, ahead of the July 2027 removal deadline, while the permitted permanent gas plant remains planned. Two more Colossus 2 sites in Southaven, Gun Range and Spam, are expected to open soon. At the close of a Nov. 9-10 evidentiary hearing, Mississippi's Environmental Quality Permit Board voted 6-1 to uphold the March air permit for 41 permanent turbines; the challengers may still go to court. On Nov. 14 roughly 5,000-6,000 gallons of propylene glycol leaked from a storage tank at an xAI Southaven facility into a drainage ditch and was being cleaned up under MDEQ oversight. A federal judge let the NAACP's Clean Air Act suit proceed on Oct. 30, and DeSoto County supervisors have pressed SpaceXAI to raise its buyout offers for 400+ nearby homes.",
    "planned_mw": 1531,
    "online_mw": 946,
    "first_power": "2025-Q4",
@@ -459,12 +460,12 @@
    "next_milestone_date": "2026-11",
    "key_risks": "NAACP Clean Air Act suit (xAI's dismissal bid denied Oct 30, 2026) and a residents' class action target the Southaven turbines; the state Permit Board upheld the 41-turbine permit in Nov 2026 but a court appeal remains possible; MDEQ stormwater violation notices (about $6.1M exposure) and a Nov 2026 coolant spill add regulatory exposure; new Memphis data center rules and a 135-day city permitting pause; continuing local opposition to noise and air pollution.",
    "sources": [
+    "https://desotocountynews.com/desoto-county-news/colossus-2-tva-connection-southaven",
     "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/",
     "https://desotocountynews.com/mississippi-news/southaven-xai-chemical-spill-ditch",
-    "https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/",
-    "https://mississippitoday.org/2026/10/21/judge-trump-administration-xai-naacp-lawsuit-southaven/"
+    "https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/"
    ],
-   "as_of": "2026-11-16"
+   "as_of": "2026-12-03"
   },
   {
    "id": "msft-fairwater-wisconsin",
@@ -657,7 +658,7 @@
    "lat": 41.1,
    "lon": -76.14,
    "status": "Under construction",
-   "status_note": "The 1,200-acre campus has been under active construction since October 2025 around a 48 MW building Talen finished in 2023; new-building commissioning dates are TBD.",
+   "status_note": "The 1,200-acre campus has been under active construction since October 2025 around a 48 MW building Talen finished in 2023; new-building commissioning dates are TBD. DEP published notice in the Sept. 19, 2026 Pennsylvania Bulletin of a new NPDES water-quality permit for treated industrial wastewater from the ADS Berwick data center to the Susquehanna River, with comments taken through Oct. 19; no final issuance has been found.",
    "planned_mw": 1920,
    "online_mw": null,
    "first_power": "2023",
@@ -674,11 +675,12 @@
    "next_milestone_date": null,
    "key_risks": "FERC earlier rejected expanding behind-the-meter supply; objections to cooling-water discharge to the Susquehanna; reactor licenses (2042/2044) cap long-term supply.",
    "sources": [
+    "https://paenvironmentdaily.blogspot.com/2026/09/dep-invites-comments-on-new-water.html?m=1",
     "https://www.amazoninnovationinpa.com/salem-township-innovation-campus/",
     "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
     "https://www.outdoornews.com/2026/01/26/data-center-in-pennsylvania-seeks-approval-to-discharge-cooling-water-into-susquehanna-river/"
    ],
-   "as_of": "2026-08-02"
+   "as_of": "2026-09-18"
   },
   {
    "id": "aws-richmond-county-nc",
@@ -762,7 +764,7 @@
    "lat": 40.51,
    "lon": -79.196,
    "status": "Under construction",
-   "status_note": "Vertical construction of the 4.4-4.5 GW gas plant has been under way since April 2026. On Nov. 19, 2026 the developer reported that the first two of seven GE Vernova 7HA.02 turbines are now set on site after water and road delivery; the CEO's earlier first-power target is Q2 2028. A Nov. 6, 2026 DOE letter says its financing office has finished the environmental reviews for a possible federal loan guarantee to Homer City Generation, now including a roughly 6-mile, 30-inch gas lateral, with the guarantee agreement still to be negotiated. Kyuden Energy Partners will operate the plant. AWS's 36-building preliminary plan is in the county's 90-day review to mid-January 2027, and the EHB has set a Dec. 8-9 hearing on the Clean Air Council/PennFuture/Sierra Club air-permit appeal.",
+   "status_note": "Vertical construction of the 4.4-4.5 GW gas plant has been under way since April 2026. On Nov. 19, 2026 the developer reported that the first two of seven GE Vernova 7HA.02 turbines are now set on site after water and road delivery; the CEO's earlier first-power target is Q2 2028. A Nov. 6, 2026 DOE letter says its financing office has finished the environmental reviews for a possible federal loan guarantee to Homer City Generation, now including a roughly 6-mile, 30-inch gas lateral, with the guarantee agreement still to be negotiated. Kyuden Energy Partners will operate the plant. In early December 2026 Aquatech was named to supply the campus's integrated water and wastewater system (raw-water treatment, boiler-feed water, wastewater recycling, stormwater reuse, minimum liquid discharge), meant to cut freshwater draws from Two Lick Creek; no commissioning date or contract value was given. AWS's 36-building preliminary plan is in the county's 90-day review to mid-January 2027, and the EHB has set a Dec. 8-9 hearing on the Clean Air Council/PennFuture/Sierra Club air-permit appeal.",
    "planned_mw": 3700,
    "online_mw": 0,
    "first_power": "2028-Q2",
@@ -772,19 +774,19 @@
    "onsite_generation": "Yes",
    "cooling": "Not described for the data halls",
    "cooling_type": "Not disclosed",
-   "water_source": "Former power station's existing water-withdrawal rights",
+   "water_source": "Former power station's existing water-withdrawal rights on Two Lick Creek; Aquatech water/wastewater system with stormwater reuse and minimum liquid discharge",
    "est_cost_busd": 10,
    "cost_note": "$10B developer figure for campus and power plant; AWS building costs undisclosed. Planned MW is the ~3,700 MW of the 4.5 GW plant reportedly reserved for data centers.",
    "next_milestone": "EHB hearing on air-permit appeal (Dec 8-9); county decision on AWS preliminary plan",
    "next_milestone_date": "2026-12-08",
    "key_risks": "Air permits appealed to the Environmental Hearing Board; resident opposition (AWS plan tabled); schedule depends on remaining turbine deliveries; federal loan guarantee not yet finalized; very large value accumulation beside one dedicated plant.",
    "sources": [
+    "https://www.globalprojectleader.co.uk/2026/12/aquatech-selected-to-deliver-integrated-water-infrastructure-for-4-4-gw-homer-city-energy-campus",
     "https://www.wpxi.com/news/local/homer-city-energy-campus-installs-first-equipment-development-10b-project-advances/XE3YMCP2SNA2ZDHX5YT7DYTBVU/",
     "https://www.energy.gov/sites/default/files/2026-11/Homer%20City-Lateral%20Pipeline.pdf",
-    "https://energynewsbeat.co/electrical-generation/kyuden-signs-on-to-run-homer-citys-4-4-gw-gas-plant-first-power-is-aimed-at-2028/",
-    "https://www.wdadradio.com/2026/10/15/indiana-county-planning-commission-accepts-proposed-amazon-data-center-plan-for-review/"
+    "https://energynewsbeat.co/electrical-generation/kyuden-signs-on-to-run-homer-citys-4-4-gw-gas-plant-first-power-is-aimed-at-2028/"
    ],
-   "as_of": "2026-11-19"
+   "as_of": "2026-12-01"
   },
   {
    "id": "google-pryor",
@@ -905,7 +907,7 @@
    "lat": 41.03,
    "lon": -104.8,
    "status": "Site prep / permitting",
-   "status_note": "Crusoe exited in June 2026 and a Google subsidiary filed an amended site plan for a 2.7 GW four-hall campus. On Nov. 5, 2026 Google formally announced a long-term $17 billion Wyoming investment for this, its first Wyoming data center, naming Tallgrass, Black Hills, AEP and Related Digital as partners; it said the campus will be air-cooled and will draw on a 702 MW AEP-developed Bloom fuel-cell installation with carbon capture plus gas generation from Tallgrass and Black Hills, without giving a schedule. Black Hills' agreements run through 2048 for up to 590 MW of grid service (including 564 MW of new gas at Cheyenne Prairie) and about 2.1 GW of contracted resources run as a private microgrid, with energy service from late 2027. Black Hills filed its Aeolus transmission certificate on Nov. 2 and expects transmission decisions around mid-2027.",
+   "status_note": "Crusoe exited in June 2026 and a Google subsidiary filed an amended site plan for a 2.7 GW four-hall campus. On Nov. 5, 2026 Google formally announced a long-term $17 billion Wyoming investment for this, its first Wyoming data center, naming Tallgrass, Black Hills, AEP and Related Digital as partners; it said the campus will be air-cooled and will draw on a 702 MW AEP-developed Bloom fuel-cell installation with carbon capture plus gas generation from Tallgrass and Black Hills, without giving a schedule. Black Hills' agreements run through 2048 for up to 590 MW of grid service (including 564 MW of new gas at Cheyenne Prairie) and about 2.1 GW of contracted resources run as a private microgrid, with energy service from late 2027. In November the Wyoming Industrial Siting Council issued a permit for the Cheyenne Prairie expansion, per Cheyenne's mayor, who said the city was awarded just over $2 million in impact assistance. Black Hills filed its Aeolus transmission certificate on Nov. 2 and expects transmission decisions around mid-2027.",
    "planned_mw": 2700,
    "online_mw": 0,
    "first_power": "2028-Q1",
@@ -920,14 +922,14 @@
    "cost_note": "$17B is Google's announced long-term Wyoming investment (Nov. 2026). About $7B is Tallgrass's power-hub investment. Black Hills' own plan is $1.8B of new generation plus $686M of transmission certificates (the $80M South Cheyenne and $606M Aeolus projects).",
    "next_milestone": "Black Hills energy service to the campus begins (late 2027)",
    "next_milestone_date": "2027",
-   "key_risks": "Developer change raised cost and schedule concerns; resident objections to water use and gas emissions; long-lead turbine and fuel-cell deliveries; Cheyenne Prairie siting permit and transmission certificates still pending.",
+   "key_risks": "Developer change raised cost and schedule concerns; resident objections to water use and gas emissions; long-lead turbine and fuel-cell deliveries; transmission certificates and the large-customer transmission cost mechanism still pending at the Wyoming PSC.",
    "sources": [
+    "https://www.wyomingnews.com/laramieboomerang/opinion/guest_column/mayors-minute-updates-on-water-policy-and-urban-farm-annexation/article_6b19e243-f7be-44ad-a6a8-65e234bf65b2.html",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
     "https://finviz.com/news/416204/black-hills-corp-reports-2026-third-quarter-results-and-reaffirms-2026-earnings-guidance",
-    "https://ir.blackhillscorp.com/news-releases/news-release-details/black-hills-corp-executes-definitive-agreements-serve-googles",
-    "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/"
+    "https://ir.blackhillscorp.com/news-releases/news-release-details/black-hills-corp-executes-definitive-agreements-serve-googles"
    ],
-   "as_of": "2026-11-05"
+   "as_of": "2026-11-14"
   },
   {
    "id": "anthropic-lake-mariner",
@@ -1084,7 +1086,7 @@
    "lat": 35.33,
    "lon": -101.56,
    "status": "Under construction",
-   "status_note": "On Nov. 12 Fermi said the August TensorWave lease and AMD's related credit support were terminated, replaced by agreements with an unnamed investment-grade hyperscaler for an initial 600 MW from 2027: a $200M prepayment, a $15M early construction deal and a still-contemplated $90M materials purchase. No definitive lease is signed. Coverage of the results points to year-end pressure: a Keystone loan facility requires mandatory prepayment if an approved customer agreement is not in hand by Dec. 31, 2026, and Texas Tech's notice to proceed, also due by Dec. 31, depends partly on a Phase 1 lease of at least 200 MW. Construction mobilization was targeted for Dec. 1. Fermi is still pre-revenue ($286.3M unrestricted cash, $958.4M net debt at Sept. 30), and its 10-Q flags substantial doubt about its ability to continue as a going concern. The 45-day comment period on the NRC draft EIS for the four AP1000 units closed Nov. 23, with the final EIS targeted for December 2026.",
+   "status_note": "On Nov. 12 Fermi said the August TensorWave lease and AMD's related credit support were terminated, replaced by a non-binding letter of intent with an unnamed investment-grade hyperscaler (reported by the FT as Amazon) for an initial 600 MW from 2027. A Nov. 23 Form 8-K said the $200M customer prepayment had been funded; Fermi aimed to mobilize crews by Dec. 1. No definitive lease is signed. Texas Tech's notice to proceed, due by Dec. 31, 2026, requires a signed Phase 1 lease of at least 200 MW; Fermi is discussing an extension that the university has not agreed to, and a Keystone loan prepayment trigger is also tied to customer agreements. Fermi is still pre-revenue ($286.3M unrestricted cash, $958.4M net debt at Sept. 30), and its 10-Q flags substantial doubt about its ability to continue as a going concern. The 45-day comment period on the NRC draft EIS for the four AP1000 units closed Nov. 23, with the final EIS targeted for December 2026.",
    "planned_mw": 11000,
    "online_mw": 0,
    "first_power": "2027-Q3",
@@ -1101,12 +1103,12 @@
    "next_milestone_date": "2026-12",
    "key_risks": "No revenue and dependent on new capital, with a going-concern warning in the 10-Q; Dec. 31, 2026 loan-prepayment and landlord deadlines tied to signing a customer lease; CEO firing litigation and a securities class action; air-permit challenges; Ogallala water scrutiny; unlicensed nuclear plans.",
    "sources": [
+    "https://theinference.org/article/fermi-s-200-million-prepayment-is-funded-but-texas-tech-needs-a-signed-tenant-by-december-31",
     "https://www.techtimes.com/articles/330603/20261114/fermi-project-matador-announces-200-million-hyperscaler-prepayment-no-signed-lease-before-year-end.htm",
     "https://www.sec.gov/Archives/edgar/data/0002071778/000121390026118351/ea031197701ex99-1.htm",
-    "https://www.fool.com/earnings/call-transcripts/2026/11/12/fermi-inc-frmi-q3-2026-earnings-call-transcript/",
-    "https://www.stocktitan.net/news/FRMI/fermi-provides-update-on-lease-agreement-as-parties-work-toward-s55mo4hurwnb.html"
+    "https://www.fool.com/earnings/call-transcripts/2026/11/12/fermi-inc-frmi-q3-2026-earnings-call-transcript/"
    ],
-   "as_of": "2026-11-14"
+   "as_of": "2026-11-25"
   },
   {
    "id": "polaris-forge-1",
@@ -1258,7 +1260,7 @@
    "lat": 38.62,
    "lon": -83.82,
    "status": "Announced",
-   "status_note": "Mason County Fiscal Court approved a development and community-benefits agreement with Meta on Oct. 13, 2026 for the 2,900-acre campus outside Maysville, and a FOX19 source said on Nov. 19 that Meta has bought the property. Meadowland mobile home park residents have 90 days from the sale to leave, with $50,000 per home paid only after they move out. The project became a local election issue: Judge-Executive Owen McNeill, an early backer who signed an NDA with the developer, lost his November re-election to Eric Bach, an anti-project candidate won a county commission seat, and Maysville's mayor lost to the council's only outspoken data center opponent; Bach has said the project may be a done deal. Two lawsuits by the residents' group We Are Mason County KY remain pending.",
+   "status_note": "Mason County Fiscal Court approved a development and community-benefits agreement with Meta on Oct. 13, 2026 for the 2,900-acre campus outside Maysville, and a FOX19 source said on Nov. 19 that Meta has bought the property. Meadowland Village mobile home park residents must vacate by Jan. 29, 2027 under an October lease-termination notice, with $50,000 per home paid only after they move out; LEX 18 reports construction is expected to begin within the next three years. The project became a local election issue: Judge-Executive Owen McNeill, an early backer who signed an NDA with the developer, lost his November re-election to Eric Bach, an anti-project candidate won a county commission seat, and Maysville's mayor lost to the council's only outspoken data center opponent; Bach has said the project may be a done deal. Two lawsuits by the residents' group We Are Mason County KY remain pending.",
    "planned_mw": 2200,
    "online_mw": null,
    "first_power": null,
@@ -1271,16 +1273,16 @@
    "water_source": "Not disclosed; Meta is funding Maysville and Western Mason Water District lines, storage, a pump station and a new regional treatment plant",
    "est_cost_busd": 10,
    "cost_note": "DCD reports a $10B initial investment with more in later phases; the county's attorney put the first phase near $15B. Officials also cite up to $800B in bonds over 40 years, a figure DCD calls likely erroneous. Community benefits exceed $115M.",
-   "next_milestone": "Meadowland residents' 90-day move-out deadline after the land sale; rulings on residents' lawsuits",
-   "next_milestone_date": null,
+   "next_milestone": "Meadowland Village residents' move-out deadline; rulings on residents' lawsuits",
+   "next_milestone_date": "2027-01-29",
    "key_risks": "Residents' lawsuits against the project, displacement of the Meadowland mobile home park, organized local opposition that reshaped county and city leadership in the November 2026 election, possible 2027 state moves to repeal data-center sales-tax breaks, and no disclosed utility or power supply plan for up to 2.2 GW.",
    "sources": [
+    "https://www.lex18.com/news/covering-kentucky/residents-at-meadowland-village-face-displacement-as-meta-data-center-project-moves-forward",
     "https://www.wkyufm.org/2026-11-19/data-centers-loomed-large-in-local-elections-as-kentucky-lawmakers-eye-new-policies",
     "https://fox19.com/2026/11/19/planned-meta-data-center-nky-means-mobile-home-park-residents-must-move",
-    "https://local12.com/news/local/meta-land-purchase-forces-nky-trailer-park-residents-leave-90-days-tech-technology-maysville-mason-county-fiscal-court-complex-data-center-industrial-project-sellout-buying-price-homes-housing",
-    "https://www.datacenterdynamics.com/en/news/meta-named-as-company-behind-3000-acre-data-center-project-in-mason-county-kentucky/"
+    "https://local12.com/news/local/meta-land-purchase-forces-nky-trailer-park-residents-leave-90-days-tech-technology-maysville-mason-county-fiscal-court-complex-data-center-industrial-project-sellout-buying-price-homes-housing"
    ],
-   "as_of": "2026-11-19"
+   "as_of": "2026-12-03"
   },
   {
    "id": "taylor-technology-campus",
@@ -2040,257 +2042,279 @@
  ],
  "news": [
   {
-   "date": "2026-11-27",
-   "project": "Project Jupiter (Doña Ana)",
-   "project_id": "stargate-project-jupiter",
-   "state": "NM",
-   "category": "Policy",
-   "headline": "New Mexico Senate majority leader expects statewide data-center moratorium and ban bills when the 2027 session opens Jan. 19",
-   "why_it_matters": "State legislation could add a further layer of delay risk for a campus already lacking its power permit.",
-   "source": "KRWG Public Media",
-   "url": "https://www.krwg.org/krwg-news/2026-11-27/nm-senate-majority-leader-discusses-proposed-upcoming-data-center-legislation"
-  },
-  {
-   "date": "2026-11-26",
-   "project": null,
-   "project_id": null,
-   "state": "US",
-   "category": "Policy",
-   "headline": "Trump threatens taxes on US firms building data centers abroad as Commerce tightens chip-export controls",
-   "why_it_matters": "Policy pressure could keep more AI capacity in the US, adding to domestic construction volume.",
-   "source": "The National",
-   "url": "https://thenationalnews.com/future/technology/2026/11/26/trumps-threat-on-ai-data-centres-could-be-an-opportunity-for-the-gulf"
-  },
-  {
-   "date": "2026-11-25",
-   "project": "Stargate Frontier (Shackelford)",
-   "project_id": "stargate-shackelford-frontier",
-   "state": "TX",
-   "category": "Power",
-   "headline": "Texas regulators approve VoltaGrid's 2.58 GW gas plant expansion to power Vantage's Frontier AI campus",
-   "why_it_matters": "A 620-engine onsite plant becomes the campus's sole power source, concentrating fire, mechanical-breakdown and gas-supply exposure.",
-   "source": "ENR",
-   "url": "https://www.enr.com/articles/64406-texas-authorizes-10-block-258-gw-power-plant-for-ai-campus"
-  },
-  {
-   "date": "2026-11-25",
-   "project": "Project Tembo (Cheyenne)",
-   "project_id": "google-tembo-cheyenne",
-   "state": "WY",
-   "category": "Policy",
-   "headline": "Cheyenne council advances power generation siting rules but lets data center noise and water standards stall",
-   "why_it_matters": "City rules on onsite generation are moving toward a Dec. 14 final vote, while data center-specific operating standards remain undefined.",
-   "source": "Wisevoter (citing Wyoming Tribune Eagle)",
-   "url": "https://wisevoter.com/world/us/wy/cheyenne/2026/11/25/cheyenne-council-power-generation-ordinance"
-  },
-  {
-   "date": "2026-11-25",
-   "project": "SpaceX Cochise Supercomputer Campus",
-   "project_id": null,
-   "state": "AZ",
-   "category": "New project",
-   "headline": "SpaceX seeks Cochise County permit for $50B, 6 GW computing campus; commission meets Dec. 9",
-   "why_it_matters": "Would be Arizona's largest data-center build, with a 24 GWh battery system and heavy new transmission exposure.",
-   "source": "AZ Big Media",
-   "url": "https://azbigmedia.com/business/spacex-proposes-50-billion-arizona-ai-computing-campus/"
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-03",
    "project": "Meta El Paso",
    "project_id": "meta-el-paso",
    "state": "TX",
-   "category": "Financing",
-   "headline": "Meta pledges $53 million over 20 years for El Paso Electric bill relief and home weatherization",
-   "why_it_matters": "Community spending may ease local opposition while the PUCT ruling on the dedicated McCloud gas plant is still pending.",
-   "source": "KTSM (via Yahoo News)",
-   "url": "https://www.yahoo.com/news/articles/meta-donates-53-million-el-171751961.html"
+   "category": "Opposition & permits",
+   "headline": "Texas PUC unanimously approves El Paso Electric's 366 MW McCloud gas plant for Meta, shielding other customers from its costs",
+   "why_it_matters": "Secures a dedicated on-site power source, but regulators flagged reliability risk from an unproven fleet of 813 modular generators.",
+   "source": "El Paso Matters via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/texas-oks-meta-power-plant-230133774.html"
   },
   {
-   "date": "2026-11-23",
-   "project": "Meta Prometheus",
+   "date": "2026-12-03",
+   "project": "xAI Colossus 2",
+   "project_id": "xai-colossus-2",
+   "state": "MS",
+   "category": "Power",
+   "headline": "TVA ties Colossus 2 into its grid as SpaceXAI cuts temporary Southaven turbines toward 12 by end of December",
+   "why_it_matters": "Shifting from on-site temporary turbines to grid supply changes the site's fire, outage and business-interruption profile.",
+   "source": "DeSoto County News",
+   "url": "https://desotocountynews.com/desoto-county-news/colossus-2-tva-connection-southaven"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "Meta Mason County",
+   "project_id": "meta-mason-county-ky",
+   "state": "KY",
+   "category": "Opposition & permits",
+   "headline": "Meadowland Village residents must leave by Jan. 29 to clear the way for Meta's Mason County campus",
+   "why_it_matters": "Site clearing is moving ahead, though construction is expected only within the next three years.",
+   "source": "LEX 18",
+   "url": "https://www.lex18.com/news/covering-kentucky/residents-at-meadowland-village-face-displacement-as-meta-data-center-project-moves-forward"
+  },
+  {
+   "date": "2026-12-03",
+   "project": null,
+   "project_id": null,
+   "state": "US",
+   "category": "Opposition & permits",
+   "headline": "Noise nuisance suits against data centers spread, including against xAI in Southaven; Gallagher says new policies limit noise and vibration payouts",
+   "why_it_matters": "Neighbor nuisance and well-damage claims are becoming a liability trend, and insurers are adding sublimits for noise and vibration.",
+   "source": "Insurance Journal (Bloomberg)",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/03/894339.htm"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "TeraWulf Justified Data Campus (Hawesville)",
+   "project_id": null,
+   "state": "KY",
+   "category": "Financing",
+   "headline": "TeraWulf seeks about $3.5B in loans and high-yield bonds for Anthropic-leased Hawesville, Kentucky AI campus on former smelter site",
+   "why_it_matters": "A large debt-financed build on a brownfield site under a Fluor EPC contract adds major builder's-risk value in Kentucky.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/terawulf-5-billion-bond-sale-kentucky/"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Stargate Port Washington (Lighthouse)",
+   "project_id": "stargate-port-washington-lighthouse",
+   "state": "WI",
+   "category": "Power",
+   "headline": "ATC says approval of $2.5-2.7B Port Washington data center transmission could take until late 2027, then 17 months to build",
+   "why_it_matters": "Grid power for the campus may not arrive until well after the buildings are finished, stretching the energization timeline.",
+   "source": "Ozaukee Press",
+   "url": "https://www.ozaukeepress.com/content/county-reaffirms-stand-power-line-route"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Prometheus (New Albany area)",
    "project_id": "meta-prometheus",
    "state": "OH",
-   "category": "Opposition & permits",
-   "headline": "Licking County planners unanimously approve Meta's preliminary plan for a 620,000 sq ft Jersey Township data center, with 14 conditions",
-   "why_it_matters": "Conditions on groundwater, wetlands, generator use, fire response and decommissioning shape the risk profile of a large new build next to a planned gas plant.",
+   "category": "Power",
+   "headline": "Ohio EPA sets December hearings on air permits for Meta-linked Neo plant and PowerConneX New Albany 3",
+   "why_it_matters": "Behind-the-meter power for New Albany data centers still hinges on pending air permits.",
    "source": "The Reporting Project",
-   "url": "https://www.thereportingproject.org/licking-county-planning-commission-approves-site-plan-for-meta-data-center-in-jersey-township/"
+   "url": "https://www.thereportingproject.org/new-albany-residents-ask-the-epa-questions-about-data-center-power-plants-and-get-no-answers-at-hearing/"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Stargate Lordstown (Trumbull County area)",
+   "project_id": null,
+   "state": "OH",
+   "category": "Policy",
+   "headline": "Niles unveils draft data center zoning with 2,000-foot setbacks and caps of 25 MW and 500,000 gallons a day",
+   "why_it_matters": "Another Mahoning Valley community is moving to tightly restrict large data centers.",
+   "source": "Tribune Chronicle",
+   "url": "https://www.tribtoday.com/news/local-news/2026/12/niles-council-gives-primer-on-new-data-center-language/"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "Meta Hyperion",
+   "project_id": "meta-hyperion",
+   "state": "LA",
+   "category": "Opposition & permits",
+   "headline": "Groups ask Baton Rouge court to block Louisiana PSC's Dec. 16 vote on seven Entergy gas plants for Meta",
+   "why_it_matters": "A court delay could push back the added generation the campus needs, extending reliance on the grid build-out schedule.",
+   "source": "WWNO / Gulf States Newsroom",
+   "url": "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants"
+  },
+  {
+   "date": "2026-12-02",
+   "project": "CoreWeave Lancaster",
+   "project_id": "coreweave-lancaster",
+   "state": "PA",
+   "category": "Opposition & permits",
+   "headline": "East Hempfield Township unanimously adopts data center zoning rules with noise limits, decommissioning plans and water-supply checks",
+   "why_it_matters": "Another Lancaster County township now restricts data center siting, narrowing options for future regional expansion.",
+   "source": "FOX43 via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/east-hempfield-township-adopts-ordinance-033548924.html"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "Project Jupiter (Dona Ana)",
+   "project_id": "stargate-project-jupiter",
+   "state": "NM",
+   "category": "Power",
+   "headline": "Oracle pitches Dona Ana County on El Paso Electric hookup for Project Jupiter, with added bill credits and water money",
+   "why_it_matters": "A grid tie-in could provide interim and backup power while the fuel-cell microgrid permit stays stalled.",
+   "source": "Albuquerque Journal",
+   "url": "https://www.abqjournal.com/news/oracle-pitches-new-investments-for-project-jupiter-utility-connection/3172827"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "Stargate Saline Township",
+   "project_id": "stargate-saline-township",
+   "state": "MI",
+   "category": "Opposition & permits",
+   "headline": "Michigan EGLE issues Saline Township data center's wastewater discharge permit, halving the draft phosphorus limit",
+   "why_it_matters": "Clears a water-permit hurdle for the campus, though discharges to the Saline River will face ongoing monitoring.",
+   "source": "The Sun Times News",
+   "url": "https://thesuntimesnews.com/state-approves-saline-data-center-wastewater-permit-tightens-phosphorus-limit/"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "xAI Colossus 2",
+   "project_id": "xai-colossus-2",
+   "state": "MS",
+   "category": "Policy",
+   "headline": "Horn Lake aldermen table one-year data center moratorium, sending it to planners first",
+   "why_it_matters": "Neighboring towns are tightening rules around the Southaven complex, limiting future expansion options.",
+   "source": "FOX13 Memphis",
+   "url": "https://www.fox13memphis.com/news/horn-lake-delays-vote-on-proposed-one-year-data-center-moratorium/article_80c4a6bb-03f9-431d-90fe-5f90822adea0.html"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "Homer City Energy Campus",
+   "project_id": "homer-city",
+   "state": "PA",
+   "category": "Construction",
+   "headline": "Aquatech picked to build integrated water and wastewater system for 4.4 GW Homer City gas plant, with stormwater reuse",
+   "why_it_matters": "Water treatment and minimum-discharge design affects the campus's dependence on Two Lick Creek and its wastewater permit exposure.",
+   "source": "Global Project Leader",
+   "url": "https://www.globalprojectleader.co.uk/2026/12/aquatech-selected-to-deliver-integrated-water-infrastructure-for-4-4-gw-homer-city-energy-campus"
+  },
+  {
+   "date": "2026-11-26",
+   "project": "Stargate Milam (Freebird)",
+   "project_id": "stargate-milam",
+   "state": "TX",
+   "category": "Construction",
+   "headline": "SB Energy IPO filing details two-building, 753 MW Milam campus for OpenAI, with first phase now expected in 2027",
+   "why_it_matters": "Pushes expected first capacity into 2027 and sets late-delivery remedies that are not excused by utility delays.",
+   "source": "Milam County Insider",
+   "url": "https://milamcountyinsider.com/news/sb-energy-ipo-filing-milam-county-stargate-details/"
+  },
+  {
+   "date": "2026-11-25",
+   "project": null,
+   "project_id": null,
+   "state": "GA",
+   "category": "Financing",
+   "headline": "Banks prepare $4.5B Meta-backed CoreWeave GPU loan tied to a Dalton, Georgia data center",
+   "why_it_matters": "GPU-secured debt raises the stakes of equipment loss or downtime at the Dalton site.",
+   "source": "Bloomberg (via Yahoo Finance)",
+   "url": "https://uk.finance.yahoo.com/news/coreweave-banks-sell-4-5-172523161.html"
+  },
+  {
+   "date": "2026-11-24",
+   "project": "Stargate Port Washington (Lighthouse)",
+   "project_id": "stargate-port-washington-lighthouse",
+   "state": "WI",
+   "category": "Opposition & permits",
+   "headline": "Judge finds Port Washington broke open records law over Vantage data center communications",
+   "why_it_matters": "Signals continued legal scrutiny of the city's handling of the project.",
+   "source": "Ozaukee Press",
+   "url": "https://www.ozaukeepress.com/content/city-violated-records-law-judge-rules"
   },
   {
    "date": "2026-11-23",
    "project": "Meta Hyperion",
    "project_id": "meta-hyperion",
    "state": "LA",
-   "category": "Power",
-   "headline": "Louisiana PSC reviews Entergy's seven-plant request for Meta; WBRZ says the vote is expected in December",
-   "why_it_matters": "Firm power for the campus's later phases depends on this approval.",
-   "source": "WBRZ",
-   "url": "https://www.wbrz.com/news/public-service-commission-reviews-entergy-request-for-seven-gas-facilities-for-meta-data-center/"
+   "category": "Opposition & permits",
+   "headline": "Community monitors near Meta's Holly Ridge site log fine-particle levels above the EPA annual standard",
+   "why_it_matters": "Construction dust and truck traffic findings could fuel complaints, permit scrutiny and liability claims near the site.",
+   "source": "WWNO / Gulf States Newsroom",
+   "url": "https://www.wwno.org/public-health/2026-11-23/early-data-show-the-air-around-metas-louisiana-data-center-is-above-epa-limits"
   },
   {
    "date": "2026-11-23",
-   "project": "Microsoft Fairwater Atlanta (QTS Fayetteville)",
-   "project_id": "msft-fairwater-atlanta",
-   "state": "GA",
-   "category": "Opposition & permits",
-   "headline": "Coweta County judge clears Jan. 12 referendum to repeal Project Sail rezoning and ban data centers countywide",
-   "why_it_matters": "A voter-driven ban next to Fayette County shows that entitlements in the region can be reversed after approval.",
-   "source": "The Citizen",
-   "url": "https://thecitizen.com/2026/11/26/will-coweta-outlaw-all-data-centers/"
-  },
-  {
-   "date": "2026-11-23",
-   "project": "Fermi Project Matador (Amarillo)",
-   "project_id": "fermi-matador",
-   "state": "TX",
-   "category": "Opposition & permits",
-   "headline": "Public comment on NRC draft environmental review of Fermi's four AP1000 reactors closes; final EIS targeted for December",
-   "why_it_matters": "The nuclear piece of the power plan still lacks safety-review dates, so the campus relies on gas generation for years.",
-   "source": "US NRC",
-   "url": "https://www.nrc.gov/facilities-safety/new-reactors/large-light-water-reactors/combined-license-applications-for-new-reactors/fermi-america-president-donald-j-trump-advanced-energy-and-intelligence-campus-units-1-4"
-  },
-  {
-   "date": "2026-11-23",
-   "project": "Google Project Cannoli (Van Buren Twp)",
-   "project_id": "google-van-buren-cannoli",
-   "state": "MI",
-   "category": "Opposition & permits",
-   "headline": "Wayne County issues stop-work order on Google's Van Buren campus over unpermitted work near county drains and roads",
-   "why_it_matters": "An open-ended construction halt with cited flood-risk and erosion issues raises builder's-risk delay and water-damage exposure.",
-   "source": "The Detroit News (via Yahoo News)",
-   "url": "https://www.yahoo.com/news/articles/wayne-county-orders-halt-google-222404292.html"
-  },
-  {
-   "date": "2026-11-20",
-   "project": "xAI Colossus 1 / Colossus 2",
-   "project_id": "xai-colossus-1",
-   "state": "TN",
-   "category": "Policy",
-   "headline": "Shelby County committee advances joint data center rules 5-0; sponsor pulls proposed 12-month moratorium",
-   "why_it_matters": "County-level rules for data centers are moving toward final votes in December, adding to the Memphis rules that already affect xAI sites.",
-   "source": "Tri-State Defender",
-   "url": "https://tri-statedefender.com/shelby-county-moves-forward-with-data-center-joint-ordinance-moratorium-vote-pushed-to-december/11/20/"
-  },
-  {
-   "date": "2026-11-20",
-   "project": null,
-   "project_id": null,
-   "state": "US",
-   "category": "Policy",
-   "headline": "Senate passes bipartisan permitting bill 62-33 that would make data centers pay for the energy they use",
-   "why_it_matters": "Faster federal permitting could speed power and transmission builds, while cost-allocation terms may shift project economics.",
-   "source": "OPB",
-   "url": "https://www.opb.org/article/2026/11/20/senate-approves-bill-to-speed-up-permitting-reviews-force-data-centers-to-pay-for-energy-costs/"
-  },
-  {
-   "date": "2026-11-19",
-   "project": "AWS Butts County (Project Lighthouse)",
-   "project_id": "aws-butts-county-ga",
-   "state": "GA",
-   "category": "Policy",
-   "headline": "Georgia Governor-elect Bottoms plans executive order pausing new data center development; length of pause not yet set",
-   "why_it_matters": "A statewide pause after the Jan. 11 inauguration could affect later Georgia phases and nearby projects.",
-   "source": "The Center Square (via Just the News)",
-   "url": "https://justthenews.com/nation/states/center-square/georgias-data-center-growth-continues-amid-proposed-pause"
-  },
-  {
-   "date": "2026-11-19",
-   "project": "Meta Mason County (Maysville)",
-   "project_id": "meta-mason-county-ky",
-   "state": "KY",
-   "category": "Opposition & permits",
-   "headline": "Mason County judge-executive who backed Meta campus loses re-election; data center critics win county and Maysville seats",
-   "why_it_matters": "New local leadership skeptical of the deal adds political uncertainty to permits and infrastructure tied to the campus.",
-   "source": "WKYU",
-   "url": "https://www.wkyufm.org/2026-11-19/data-centers-loomed-large-in-local-elections-as-kentucky-lawmakers-eye-new-policies"
-  },
-  {
-   "date": "2026-11-19",
-   "project": null,
-   "project_id": null,
-   "state": "TX",
-   "category": "Opposition & permits",
-   "headline": "Texas regulator resumes data-center permit reviews; SpaceX Starbase generators authorized; ERCOT findings due Dec. 10",
-   "why_it_matters": "Restarted Texas approvals can unfreeze delayed construction schedules, though the incoming governor favors a moratorium.",
-   "source": "Insurance Journal",
-   "url": "https://www.insurancejournal.com/news/southcentral/2026/11/19/893149.htm"
-  },
-  {
-   "date": "2026-11-18",
-   "project": "Texas statewide",
-   "project_id": "stargate-shackelford-frontier",
-   "state": "TX",
-   "category": "Policy",
-   "headline": "TCEQ quietly restarts data-center permitting, approves three gas plants and reactivates 17 suspended construction approvals",
-   "why_it_matters": "Texas sites regain permit momentum, but the restart came without public notice and may draw challenges.",
-   "source": "FracTracker Alliance",
-   "url": "https://fractracker.org/2026/11/texas-regulator-restarts-data-center-permitting/"
-  },
-  {
-   "date": "2026-11-18",
-   "project": "xAI Colossus 2",
-   "project_id": "xai-colossus-2",
-   "state": "MS",
-   "category": "Policy",
-   "headline": "Horn Lake, next to Southaven, schedules Nov. 30 hearing on at least a one-year data center moratorium",
-   "why_it_matters": "Shows the backlash against SpaceXAI's Southaven expansion spreading to neighboring DeSoto County towns.",
-   "source": "DeSoto County News",
-   "url": "https://desotocountynews.com/desoto-county-news/horn-lake-data-center-moratorium-hearing/"
-  },
-  {
-   "date": "2026-11-18",
    "project": "xAI Colossus 1",
    "project_id": "xai-colossus-1",
    "state": "TN",
    "category": "Policy",
-   "headline": "Memphis puts $3.26M of Colossus 1 tax revenue into home repairs and neighborhood programs around the site",
-   "why_it_matters": "A community-benefits payout tied to the site may affect local sentiment toward the operation.",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/usd3-26-million-in-spacex-ai-data-center-revenue-will-be-pumped-back-into-the-city-of-memphis-up-to-usd25-000-on-offer-to-low-income-residents-for-repairs-and-home-improvements"
+   "headline": "Shelby County Commission passes data center cooling and energy rules on first reading, 9-4",
+   "why_it_matters": "A ban on routine evaporative cooling could change cooling designs and costs for new or expanded Memphis-area sites.",
+   "source": "WATN (ABC24) via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/county-commission-passes-first-reading-235247320.html"
   },
   {
-   "date": "2026-11-18",
-   "project": "Microsoft Fairwater Atlanta (QTS Fayetteville)",
-   "project_id": "msft-fairwater-atlanta",
-   "state": "GA",
-   "category": "Incident",
-   "headline": "Written threat halts construction and forces partial evacuation at QTS Fayetteville campus; QTS says work resumes next day",
-   "why_it_matters": "Shows that site-security incidents can stop work for a day on a live campus, though QTS reported no customer impact.",
-   "source": "The Citizen",
-   "url": "https://thecitizen.com/2026/11/19/written-threat-prompts-evacuation-at-qts-construction-site-in-fayetteville/"
-  },
-  {
-   "date": "2026-11-18",
-   "project": "Homer City Energy Campus",
-   "project_id": "homer-city",
-   "state": "PA",
-   "category": "Construction",
-   "headline": "First two of seven GE Vernova turbines set at Homer City; remaining five to arrive in phases through 2027",
-   "why_it_matters": "Heavy-lift deliveries by rail and road through 2027 remain a transit and installation exposure for builder's-risk cover.",
-   "source": "Power Engineering",
-   "url": "https://www.power-eng.com/?p=137533"
-  },
-  {
-   "date": "2026-11-18",
-   "project": "CoreWeave Lancaster",
-   "project_id": "coreweave-lancaster",
-   "state": "PA",
+   "date": "2026-11-21",
+   "project": "AWS Richmond County",
+   "project_id": "aws-richmond-county-nc",
+   "state": "NC",
    "category": "Policy",
-   "headline": "East Cocalico Township unanimously adopts data center rules with 15-acre minimum lots, large setbacks and water studies",
-   "why_it_matters": "Lancaster County townships keep tightening siting rules, limiting expansion sites near the CoreWeave campus.",
-   "source": "LNP | LancasterOnline",
-   "url": "https://lancasteronline.com/news/regional/east-cocalico-twp-supervisors-unanimously-approve-ordinance-restricting-data-centers/article_2914574a-ea39-4680-9db3-e5abd7b332fc.html"
+   "headline": "NC regulators approve Duke rate hikes and require 15-year contracts for data centers above 100 MW",
+   "why_it_matters": "Long minimum-bill contracts shift stranded-cost risk onto large data center customers in Duke territory.",
+   "source": "GCN",
+   "url": "https://gcn.com/north-carolina-duke-energy-rate-hikes/23418"
   },
   {
-   "date": "2026-11-18",
-   "project": "Prince William Digital Gateway",
-   "project_id": "pw-digital-gateway",
-   "state": "VA",
+   "date": "2026-11-19",
+   "project": "Ohio behind-the-meter gas plants",
+   "project_id": null,
+   "state": "OH",
+   "category": "Power",
+   "headline": "Ohio Power Siting Board approves 1,350 MW Fairfield and 800 MW Ashville gas plants to serve adjacent data centers off-grid",
+   "why_it_matters": "Off-grid gas generation is becoming the default power model for big Ohio data centers, shifting fire and outage exposure on-site.",
+   "source": "PUCO/OPSB",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25"
+  },
+  {
+   "date": "2026-11-19",
+   "project": "SpaceX/xAI Colossus 3 (Cochise County)",
+   "project_id": null,
+   "state": "AZ",
+   "category": "Opposition & permits",
+   "headline": "Arizona AG asks Cochise County to delay Dec. 9 vote on SpaceX's 6 GW campus, citing power gap and fire risk from 6,150 Megapacks",
+   "why_it_matters": "A huge battery fleet outside any fire district is a property fire exposure that regulators are now questioning.",
+   "source": "AZFamily",
+   "url": "https://www.azfamily.com/2026/11/19/ag-mayes-asks-cochise-county-delay-vote-50b-spacex-data-center/"
+  },
+  {
+   "date": "2026-11-17",
+   "project": "Google West Memphis",
+   "project_id": "google-west-memphis",
+   "state": "AR",
    "category": "Policy",
-   "headline": "Prince William supervisors direct staff to draft low-frequency octave-band noise limits for data centers",
-   "why_it_matters": "Tighter noise enforcement could force retrofits or operating limits at county data centers.",
-   "source": "Potomac Local",
-   "url": "https://www.potomaclocal.com/2026/11/18/supervisors-direct-staff-to-add-octave-band-limits-for-data-center-noise/"
+   "headline": "Arkansas senators file bill to repeal 2025 law letting utilities bill customers for plants before construction",
+   "why_it_matters": "Repeal could alter cost recovery for Entergy plants built to serve the Google campus.",
+   "source": "States Newsroom / Arkansas Advocate",
+   "url": "https://www.newsfromthestates.com/node/438832"
+  },
+  {
+   "date": "2026-11-17",
+   "project": null,
+   "project_id": null,
+   "state": "US",
+   "category": "Policy",
+   "headline": "PJM, MISO, CAISO, NYISO and ISO-NE file large-load interconnection reforms at FERC; PJM proposes one-year fast energization and ride-through rules",
+   "why_it_matters": "New ride-through and cost-allocation rules will shape how quickly campuses energize and how they must behave in grid faults.",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/pjm-rto-large-load-interconnection-ferc-show-cause/874872/"
+  },
+  {
+   "date": "2026-11-14",
+   "project": "Project Tembo (Cheyenne)",
+   "project_id": "google-tembo-cheyenne",
+   "state": "WY",
+   "category": "Power",
+   "headline": "Wyoming siting council grants permit for Black Hills' Cheyenne Prairie gas expansion serving Google campus, mayor says",
+   "why_it_matters": "A key state approval for the dedicated generation behind Google's Cheyenne campus is in place, easing one power-supply schedule risk.",
+   "source": "Wyoming Tribune Eagle / Laramie Boomerang (Mayor's Minute)",
+   "url": "https://www.wyomingnews.com/laramieboomerang/opinion/guest_column/mayors-minute-updates-on-water-policy-and-urban-farm-annexation/article_6b19e243-f7be-44ad-a6a8-65e234bf65b2.html"
   }
  ],
  "permits": [
@@ -2700,7 +2724,7 @@
    "agency": "Public Utility Commission of Texas",
    "action": "ALJs recommend conditional approval of McCloud plant",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-12-07",
    "summary": "After a July hearing, administrative law judges issued a proposed decision finding El Paso Electric had not properly studied alternatives or run an RFP, and recommended approval only if ratepayers bear none of the capital or operating costs, otherwise denial; no commission vote had been set.",
    "schedule_impact": "The five commissioners make the final decision on whether and on what cost terms the plant is approved; no vote date had been set as of the article.",
@@ -2821,7 +2845,7 @@
    "agency": "East Hempfield Township",
    "action": "Starts curative amendment on data centers; vote possible December",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-12-02",
    "summary": "East Hempfield Township in Lancaster County began adopting a curative amendment on data centers, with a vote possible as soon as December.",
    "schedule_impact": "Adds another Lancaster-area township with pending data center limits; no direct link to the city campus is reported.",
@@ -3366,7 +3390,7 @@
    "agency": "Warren Township Zoning Commission",
    "action": "Drafts temporary data center moratorium and zoning rules",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": null,
    "summary": "Warren Township's zoning commission, noting the township has no data center zoning rules, is working toward a temporary moratorium and drafting language requiring data centers to meet township guidelines; one trustee said the trustee board had not discussed or decided on a moratorium.",
    "schedule_impact": "If adopted, it would put a temporary pause on data centers in Warren Township; as of late August no decision had been made and the source does not tie it to the Lordstown campus.",
@@ -3705,7 +3729,7 @@
    "agency": "Wyoming Industrial Siting Council",
    "action": "Industrial siting permit filed for Cheyenne Prairie gas expansion",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-11-09",
    "summary": "Black Hills filed for an industrial siting permit in July 2026 to add 564 MW of new gas generation at its Cheyenne Prairie station. The plant will serve Google's Cheyenne data center, with about $1.8B to be spent in 2027–2029. The release does not name the agency; this permit type in Wyoming is issued by the Industrial Siting Council.",
    "schedule_impact": "Black Hills plans to start construction in 2027, with energy service for Google planned to begin in late 2027.",
@@ -4673,7 +4697,7 @@
    "action": "PSC fast-tracks Entergy request for seven more gas plants",
    "status": "Filed / pending",
    "open": true,
-   "next_date": "2026-12-10",
+   "next_date": "2026-12-16",
    "summary": "On a 4-1 vote the PSC put Entergy's application for seven more gas plants for a second Meta data center in Richland Parish on an accelerated schedule of under eight months, skipping competitive bidding. A final vote is set for Nov. 18; the plants would bring the total to ten with the three already approved.",
    "schedule_impact": "The Nov. 18 final PSC vote decides whether the gas plants for Meta's second Richland Parish data center go ahead.",
    "source": "WWNO",
@@ -5454,7 +5478,7 @@
    "agency": "Pennsylvania DEP",
    "action": "NPDES application for cooling-water discharge to Susquehanna",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": null,
    "summary": "As of January 26, 2026, Amazon Data Services had applied to DEP for an NPDES permit to discharge used cooling water, described as continuous but intermittent, into the Susquehanna River near Salem Township, Luzerne County. The article gives no decision timeline.",
    "schedule_impact": "The discharge is not authorized until DEP acts on the permit.",
@@ -5655,7 +5679,7 @@
    "agency": "Public Utility Commission of Texas",
    "action": "El Paso Electric applies to build 366 MW McCloud plant",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-12-07",
    "summary": "El Paso Electric applied to the PUC in December for a $499 million, 366 MW natural gas plant made of 813 modular generators to power Meta's planned 1 GW El Paso data center.",
    "schedule_impact": "The plant needs PUC approval; an administrative law judge proposal has recommended conditions, and no commission vote had been set.",
@@ -7426,7 +7450,7 @@
    "agency": "Michigan EGLE Water Resources Division",
    "action": "Hearing on NPDES permit for onsite sanitary wastewater plant",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": null,
    "summary": "EGLE held a public hearing on a draft discharge permit that would let the data center's onsite plant release treated employee sanitary wastewater to the Saline River, with a 0.2 mg/L phosphorus limit, no PFAS monitoring, and no cooling or other industrial water allowed; comments closed at midnight Oct 23.",
    "schedule_impact": "Covers only staff sanitary waste; EGLE said other permits may still be needed for cooling water, water withdrawals or nearby waterways, and no decision date was given.",
@@ -8100,7 +8124,7 @@
    "agency": "Vienna Township Board of Trustees",
    "action": "Trustees send proposed data center zoning back for revisions",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": null,
    "summary": "By a 2-1 vote, trustees returned the proposed data center zoning rules for language changes after residents raised concerns about power-cost pass-through, permitted locations and electricity supply; a trustee estimated the rework will take at least three to four months.",
    "schedule_impact": "Local rule-making only; township data center rules are unlikely before early 2027, and the article does not connect them to the Lordstown site.",
@@ -8121,7 +8145,7 @@
    "action": "Extends data center moratorium 180 days; zoning hearing set",
    "status": "In effect",
    "open": true,
-   "next_date": "2026-12-02",
+   "next_date": null,
    "summary": "Niles council approved a 180-day extension of its temporary data center moratorium and scheduled a Dec. 2 public hearing on data center amendments to the zoning code, while residents organize a petition for a ban on the November 2027 ballot.",
    "schedule_impact": "Keeps Niles closed to new data center permits while it adopts rules; a sponsor said the full 180 days may not be needed. The article does not tie it to the Lordstown campus.",
    "source": "Tribune Chronicle",
@@ -8562,7 +8586,7 @@
    "agency": "Cheyenne City Council",
    "action": "Council delays development-code noise rules two weeks",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-11-23",
    "summary": "At its Monday meeting Cheyenne's council postponed second reading of the development-code amendment on construction sites and noise for two weeks, over opposition from council members Emmons, Segrave and Rinne, after Microsoft's local director asked the city to keep the existing industrial limits of 60 decibels by day and 55 at night rather than the proposed 45 decibels in residential areas and 65 elsewhere.",
    "schedule_impact": "City noise standards that would apply to data center projects stay unsettled until at least the Nov. 23 second reading.",
@@ -9177,7 +9201,7 @@
    "agency": "Shelby County Commission",
    "action": "Committee advances amended joint city-county data center ordinance 5-0",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-12-03",
    "summary": "In Nov. 18 committee meetings, commissioners voted 5-0 with five abstentions to advance an amended joint ordinance to regulate data centers in unincorporated Shelby County, with changes mostly aligning its wording to the Memphis council's version; a joint Land Use Control Board vote is scheduled for Dec. 3.",
    "schedule_impact": "Not final yet; the article says a third and final commission vote could come as soon as Dec. 6 (it gives conflicting LUCB dates) and notes that behind-the-meter generation is not addressed.",
@@ -9218,7 +9242,7 @@
    "agency": "City of Horn Lake Board of Aldermen",
    "action": "Public hearing set on at least one-year data center moratorium",
    "status": "Filed / pending",
-   "open": true,
+   "open": false,
    "next_date": "2026-11-30",
    "summary": "Horn Lake, which borders Southaven, scheduled a Nov. 30 public hearing on a temporary moratorium of at least one year that would stop the city from processing or approving new data centers or expansions above 5 MW of projected load, with aldermen to decide afterward.",
    "schedule_impact": "Would apply only inside Horn Lake city limits and would not affect SpaceXAI's Southaven projects, per the article.",
@@ -9465,6 +9489,508 @@
    "schedule_impact": "If enacted, by-right Virginia sites could need new local votes, but the proposals are not yet bills and their outcome is uncertain.",
    "source": "Virginia Mercury (via Yahoo News)",
    "url": "https://www.yahoo.com/news/politics/articles/spanberger-va-democrats-pitch-medical-102800043.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "elpaso-puct-mccloud-ccn-approved-2026-12",
+   "project_ids": [
+    "meta-el-paso"
+   ],
+   "scope": "Site",
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "type": "Utility & rates",
+   "agency": "Public Utility Commission of Texas",
+   "action": "Unanimously approves McCloud plant with customer cost protections",
+   "status": "Approved with conditions",
+   "open": false,
+   "next_date": null,
+   "summary": "Commissioners unanimously let El Paso Electric build the 366 MW, 813-generator McCloud plant beside Meta's campus, barring charges to other customers and keeping its costs out of rates unless a later rate case shows the grid needs it, with Meta covering construction and operation until a grid tie-in.",
+   "schedule_impact": "Clears the way for a roughly 10-month build of the plant, though the order notes there is no track record for modular generators serving a near-constant load.",
+   "source": "El Paso Matters via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/texas-oks-meta-power-plant-230133774.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "jupiter-dona-ana-epe-tie-in-cba-vote-2026-12",
+   "project_ids": [
+    "stargate-project-jupiter"
+   ],
+   "scope": "Site",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "type": "Incentives & tax",
+   "agency": "Dona Ana County Board of County Commissioners",
+   "action": "Oracle seeks new benefits deal allowing El Paso Electric tie-in",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-08",
+   "summary": "Oracle presented commissioners a revised community benefits agreement centered on connecting the campus to El Paso Electric for construction, commissioning and emergency backup, offering bill credits, payment of project grid costs and water and healthcare funding; no vote was taken at the work session.",
+   "schedule_impact": "A vote on the tie-in is set for Dec. 8; residents asked for a delay, and approval could give the campus a grid power path while the microgrid air permit remains stalled.",
+   "source": "KRWG",
+   "url": "https://www.krwg.org/krwg-news/2026-12-01/oracle-presents-new-project-jupiter-community-benefits-agreement",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "niles-data-center-zoning-amendments-hearing-2026-12",
+   "project_ids": [
+    "stargate-lordstown"
+   ],
+   "scope": "Local area",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Niles City Council",
+   "action": "Hearing presents draft data center zoning code amendments",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "Niles presented, without a vote, draft zoning rules that would keep large data centers 2,000 feet from residential districts, schools and parks, cap them at 25 MW and 500,000 gallons per day of city water, and limit outdoor lighting, with adoption needing three readings inside the extended 180-day moratorium.",
+   "schedule_impact": "No current project is affected, but the caps would sharply limit any large data center in the city.",
+   "source": "Tribune Chronicle",
+   "url": "https://www.tribtoday.com/news/local-news/2026/12/niles-council-gives-primer-on-new-data-center-language/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "warren-township-data-center-moratorium-2026-11",
+   "project_ids": [
+    "stargate-lordstown"
+   ],
+   "scope": "Local area",
+   "date": "2026-11-24",
+   "date_precision": "day",
+   "type": "Local moratorium",
+   "agency": "Warren Township Trustees",
+   "action": "Six-month moratorium on data center zoning applications",
+   "status": "In effect",
+   "open": true,
+   "next_date": "2026-12-07",
+   "summary": "Warren Township trustees voted 3-0 for a six-month, extendable moratorium on data center zoning applications while the zoning commission, which takes up the topic Dec. 7, drafts rules coordinated with Champion Township for the former Copperweld Steel site.",
+   "schedule_impact": "No data center request is pending in the township, so no project is delayed.",
+   "source": "Tribune Chronicle",
+   "url": "https://www.tribtoday.com/news/local-news/2026/11/warren-township-places-moratorium-on-data-centers/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "vienna-township-data-center-zoning-revised-2026-12",
+   "project_ids": [
+    "stargate-lordstown"
+   ],
+   "scope": "Local area",
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Vienna Township Trustees",
+   "action": "Revised data center zoning text heard; trustee vote set",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-07",
+   "summary": "Residents heard the zoning commission's reworked data center rules, which shrink allowed site size to 10-75 acres, tighten property-line noise limits to 55 dB day and 45 dB night with annual monitoring, bar the township and residents from paying for utility upgrades and require hazardous-material and bonded decommissioning plans; trustees are to vote the following Monday.",
+   "schedule_impact": "Rules would govern any future township data center; the township moratorium remains in place meanwhile.",
+   "source": "Tribune Chronicle",
+   "url": "https://www.tribtoday.com/news/local-news/2026/12/vienna-trustees-to-decide-on-data-center-zoning-language/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "saline-egle-npdes-mi0060445-issued-2026-11",
+   "project_ids": [
+    "stargate-saline-township"
+   ],
+   "scope": "Site",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "type": "Water & discharge",
+   "agency": "Michigan EGLE",
+   "action": "NPDES permit issued for treated sanitary wastewater discharge",
+   "status": "Approved with conditions",
+   "open": false,
+   "next_date": null,
+   "summary": "After 609 written comments and an October hearing, EGLE issued permit MI0060445, effective Dec. 1, 2026 through Oct. 1, 2030, letting the campus's roughly 16,000 gpd on-site plant discharge treated employee sanitary wastewater to the Saline River with a 0.1 mg/L monthly phosphorus limit, half the draft figure, while spent cooling fluid must be hauled off-site.",
+   "schedule_impact": "Removes a wastewater permitting hurdle; the engineer said discharge was not planned within 60 days of Nov. 19.",
+   "source": "The Sun Times News",
+   "url": "https://thesuntimesnews.com/state-approves-saline-data-center-wastewater-permit-tightens-phosphorus-limit/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "portwash-open-records-ruling-2026-11",
+   "project_ids": [
+    "stargate-port-washington-lighthouse"
+   ],
+   "scope": "Site",
+   "date": "2026-11-23",
+   "date_precision": "day",
+   "type": "Litigation",
+   "agency": "Ozaukee County Circuit Court",
+   "action": "Judge rules city broke open records law on Vantage records",
+   "status": "In effect",
+   "open": true,
+   "next_date": "2027-01-11",
+   "summary": "Judge Adam Gerol found Port Washington violated Wisconsin's open records law in answering a resident's request for city communications with Vantage and its engineer about the data center, ordering a $100 fine, $1,000 in punitive damages, attorney fees to be set Jan. 11 and a review to confirm all requested records were produced.",
+   "schedule_impact": "No direct effect on construction; it adds to scrutiny of the city's dealings on the project.",
+   "source": "Ozaukee Press",
+   "url": "https://www.ozaukeepress.com/content/city-violated-records-law-judge-rules",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "portwash-water-booster-station-land-2026-12",
+   "project_ids": [
+    "stargate-port-washington-lighthouse"
+   ],
+   "scope": "Site",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "type": "Water & discharge",
+   "agency": "Port Washington Common Council",
+   "action": "Council agrees to buy land for Vantage-funded water booster station",
+   "status": "Approved",
+   "open": false,
+   "next_date": null,
+   "summary": "The Common Council agreed to buy a 7.65-acre South Park Street parcel from Aldrich Chemical for $650,000 for a new water booster station, paid for by Vantage, that would serve the Lighthouse campus and replace two roughly 75-year-old city stations; Aldrich sign-off and surveys and environmental checks are still pending.",
+   "schedule_impact": "Supports campus water supply; timing of the station's construction was not given.",
+   "source": "Ozaukee Press",
+   "url": "https://www.ozaukeepress.com/content/city-buy-land-data-center-water-station",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "prometheus-neo-air-permit-p0140740",
+   "project_ids": [
+    "meta-prometheus"
+   ],
+   "scope": "Site",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "type": "Air permit",
+   "agency": "Ohio EPA",
+   "action": "Draft air permit for 500 MW Neo gas plant out for comment",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-17",
+   "summary": "Ohio EPA's draft air permit P0140740 for Will-Power Ohio's 500 MW Neo gas plant on Beaver Road, which would serve a Meta data center, has a public hearing Dec. 17 in Pataskala and a comment deadline of Dec. 20.",
+   "schedule_impact": "Neo cannot be built until both the air permit and the separate OPSB certificate are issued.",
+   "source": "The Reporting Project",
+   "url": "https://www.thereportingproject.org/new-albany-residents-ask-the-epa-questions-about-data-center-power-plants-and-get-no-answers-at-hearing/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "powerconnex-new-albany-3-air-permit-p0140005",
+   "project_ids": [
+    "meta-prometheus"
+   ],
+   "scope": "Local area",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "type": "Air permit",
+   "agency": "Ohio EPA",
+   "action": "Draft air permit hearing set for PowerConneX New Albany 3",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-21",
+   "summary": "Ohio EPA scheduled a Dec. 21 public hearing in Pataskala on draft air permit P0140005 for the PowerConneX New Albany 3 Energy Center, which would power the adjacent EdgeConneX data center and is also before the OPSB in case 26-0361-EL-BGN.",
+   "schedule_impact": "The plant still needs both the air permit and an OPSB certificate before construction.",
+   "source": "The Reporting Project",
+   "url": "https://www.thereportingproject.org/new-albany-residents-ask-the-epa-questions-about-data-center-power-plants-and-get-no-answers-at-hearing/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "hyperion-lightning-directive-preliminary-injunction-motion-2026-12-02",
+   "project_ids": [
+    "meta-hyperion"
+   ],
+   "scope": "Site",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "type": "Litigation",
+   "agency": "19th Judicial District Court (Baton Rouge)",
+   "action": "Groups seek injunction blocking PSC use of Lightning Directive",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "The Louisiana Landowners Coalition, Louisiana Citizen Advocacy Group and Save My Louisiana moved for a preliminary injunction barring the PSC from applying its fast-track directive while the court weighs whether it was adopted lawfully, aiming at the Dec. 16 vote on Entergy's seven Meta gas plants and asking for a hearing Dec. 10, 11 or 14.",
+   "schedule_impact": "If granted, the injunction could delay approval of the additional gas plants planned to serve the campus.",
+   "source": "WWNO / Gulf States Newsroom",
+   "url": "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "shelby-county-data-center-ordinance-first-reading-2026-11-23",
+   "project_ids": [
+    "xai-colossus-1",
+    "xai-colossus-2"
+   ],
+   "scope": "Local area",
+   "date": "2026-11-23",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Shelby County Board of Commissioners",
+   "action": "Data center regulation ordinance passes first reading 9-4",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "Commissioners voted 9-4 on first reading for a Unified Development Code amendment governing large data centers that would bar routine evaporative and once-through cooling, require closed-loop water systems and phase toward non-carbon power, with no moratorium; two more readings are needed.",
+   "schedule_impact": "Final rules could add cooling and energy conditions for new or expanded data centers in the county.",
+   "source": "WATN (ABC24) via Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/county-commission-passes-first-reading-235247320.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "horn-lake-ms-data-center-moratorium-vote-tabled-2026-12-01",
+   "project_ids": [
+    "xai-colossus-2"
+   ],
+   "scope": "Local area",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "type": "Local moratorium",
+   "agency": "Horn Lake Board of Aldermen",
+   "action": "Aldermen table one-year data center moratorium pending planning review",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "After the Nov. 30 public hearing, Horn Lake aldermen tabled the proposed one-year pause on new or expanded large data centers so the Planning Commission can review it later in December, with a board vote possible as early as January 2027.",
+   "schedule_impact": "No effect on existing Southaven operations; it would limit new data center development in neighboring Horn Lake if adopted.",
+   "source": "FOX13 Memphis",
+   "url": "https://www.fox13memphis.com/news/horn-lake-delays-vote-on-proposed-one-year-data-center-moratorium/article_80c4a6bb-03f9-431d-90fe-5f90822adea0.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "jackson-ms-council-rejects-moratorium-repeal-2026-11-17",
+   "project_ids": [
+    "aws-madison-county-ms"
+   ],
+   "scope": "Local area",
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "type": "Local moratorium",
+   "agency": "Jackson City Council",
+   "action": "Council votes 5-2 against lifting data center moratorium",
+   "status": "In effect",
+   "open": true,
+   "next_date": "2027-04-04",
+   "summary": "Jackson's council defeated an ordinance to rescind its temporary data center ban, leaving the city unable to accept or approve permits for new or expanded data centers until April 4 unless rescinded sooner.",
+   "schedule_impact": "No direct effect on Amazon's Madison County campuses; it keeps new data center projects out of neighboring Jackson for now.",
+   "source": "WLBT",
+   "url": "https://www.wlbt.com/2026/11/18/council-rejects-ordinance-lifting-jacksons-data-center-ban/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "ar-sb2-repeal-generating-arkansas-jobs-act-2026-11",
+   "project_ids": [
+    "google-west-memphis"
+   ],
+   "scope": "State",
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "type": "State rule",
+   "agency": "Arkansas General Assembly",
+   "action": "Senate Bill 2 filed to repeal 2025 utility pre-build cost law",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2027-01-11",
+   "summary": "Sen. Clint Penzo prefiled a bill to fully repeal the Generating Arkansas Jobs Act of 2025, including its strategic investment rider that lets utilities bill customers for plants before they are built, one of which supplies Google's West Memphis campus.",
+   "schedule_impact": "Repeal could change how Entergy recovers costs for plants serving the campus; effect on its power schedule is unclear.",
+   "source": "States Newsroom / Arkansas Advocate",
+   "url": "https://www.newsfromthestates.com/node/438832",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "tn-hb0027-data-center-sales-tax-exemption-pause-2026-12",
+   "project_ids": [
+    "xai-colossus-1",
+    "xai-colossus-2"
+   ],
+   "scope": "State",
+   "date": "2026-12-01",
+   "date_precision": "month",
+   "type": "Incentives & tax",
+   "agency": "Tennessee General Assembly",
+   "action": "Bill filed to pause new data center sales tax exemptions",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "Rep. Aftyn Behn filed the No Blank Checks for Data Centers Act (HB0027) for the 2027 session, which would halt new data center sales tax exemption certificates from July 1, 2027 to June 30, 2030 and add electricity reporting and impact reviews.",
+   "schedule_impact": "If enacted, it could raise equipment costs for new Tennessee data center phases; existing certificates could be renewed if compliant.",
+   "source": "Local 3 News",
+   "url": "https://www.local3news.com/local-news/update-tn-rep-behn-files-three-year-pause-on-data-center-tax-exemptions/article_c604fa88-8e62-44c1-819e-bb093213c191.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "ncuc-duke-rate-orders-large-load-terms-2026-11-16",
+   "project_ids": [
+    "aws-richmond-county-nc"
+   ],
+   "scope": "State",
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "type": "Utility & rates",
+   "agency": "North Carolina Utilities Commission",
+   "action": "Duke rate orders set long-term terms for big data centers",
+   "status": "Approved with conditions",
+   "open": false,
+   "next_date": null,
+   "summary": "The commission's written orders approved Duke Energy Carolinas and Duke Energy Progress rate increases and set large-load terms, including 15-year minimum contracts for facilities above 100 MW and minimum billing at 75% of contracted demand.",
+   "schedule_impact": "Adds long-term financial commitments for large new loads in Duke territory; no direct construction effect reported.",
+   "source": "GCN",
+   "url": "https://gcn.com/north-carolina-duke-energy-rate-hikes/23418",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "east-hempfield-data-center-ordinance-adopted-2026-12",
+   "project_ids": [
+    "coreweave-lancaster"
+   ],
+   "scope": "Local area",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "East Hempfield Township Board of Supervisors",
+   "action": "Unanimously adopts ordinance regulating data center development",
+   "status": "Approved",
+   "open": false,
+   "next_date": null,
+   "summary": "East Hempfield supervisors unanimously adopted zoning rules that confine data centers to specified zones, add noise limits, require a decommissioning plan and require developers to confirm water supply with the township's municipal authority; officials said the township cannot ban data centers outright, no projects are pending, and the rules will be updated with county recommendations.",
+   "schedule_impact": "No direct effect on the Lancaster city CoreWeave sites; adds to tightening rules in neighboring townships.",
+   "source": "FOX43 via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/east-hempfield-township-adopts-ordinance-033548924.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "pa-dep-npdes-ads-berwick-draft-notice-2026-09",
+   "project_ids": [
+    "aws-salem-susquehanna"
+   ],
+   "scope": "Site",
+   "date": "2026-09-19",
+   "date_precision": "day",
+   "type": "Water & discharge",
+   "agency": "Pennsylvania DEP, Northeast Regional Office",
+   "action": "Notices new NPDES permit for data center discharge to Susquehanna",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "DEP published notice in the Sept. 19, 2026 Pennsylvania Bulletin of a new NPDES water-quality permit for treated industrial waste from the Amazon Data Services ADS Berwick data center in Salem Township to the Susquehanna River, taking comments for 30 days through Oct. 19 with a hearing available on request.",
+   "schedule_impact": "Final permit still pending; discharge approval is needed for the evaporative-cooling buildout but no delay has been reported.",
+   "source": "PA Environment Digest Blog",
+   "url": "https://paenvironmentdaily.blogspot.com/2026/09/dep-invites-comments-on-new-water.html?m=1",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "hanover-twp-luzerne-dc-overlay-hearing-canceled-2026-11",
+   "project_ids": [
+    "aws-salem-susquehanna"
+   ],
+   "scope": "Local area",
+   "date": "2026-11-22",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Hanover Township (Luzerne County) Board of Commissioners",
+   "action": "Cancels Dec. 9 hearing on proposed data center overlay district",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "Hanover Township commissioners called off the Dec. 9 public hearing on a zoning amendment that would create a Data Center Overlay (DC-O) District allowing data centers as a conditional use, saying they need more time to weigh comments from residents and neighboring communities; no new date was set and no data center applications have been filed.",
+   "schedule_impact": "No effect on the Salem Township campus; shows continued local caution in Luzerne County.",
+   "source": "Times Leader",
+   "url": "https://www.timesleader.com/news/1766134/hanover-township-cancels-dec-9-public-hearing-on-proposed-data-center-overlay-district",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "hazle-twp-data-center-curative-amendment-2026-10",
+   "project_ids": [
+    "aws-salem-susquehanna"
+   ],
+   "scope": "Local area",
+   "date": "2026-10-29",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Hazle Township (Luzerne County)",
+   "action": "Debates curative data center ordinance; adoption deadline Dec. 7",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-07",
+   "summary": "At a special planning meeting, residents debated Hazle Township's draft curative amendment that would make data centers a permitted use in the I-1 Industrial District, allow related substations, battery storage and small modular reactors by special exception, and cut setbacks from 1,250 to 500 feet; the solicitor said the township must approve a curative amendment by Dec. 7 after its June declaration that its zoning was invalid on data centers.",
+   "schedule_impact": "No effect on the Salem Township campus; affects where competing Luzerne County data center projects can locate.",
+   "source": "Times Leader",
+   "url": "https://www.timesleader.com/news/1763912/hazle-twp-residents-debate-proposed-data-center-ordinance",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "wy-isc-cheyenne-prairie-expansion-permit-issued",
+   "project_ids": [
+    "google-tembo-cheyenne"
+   ],
+   "scope": "Site",
+   "date": "2026-11-01",
+   "date_precision": "month",
+   "type": "Construction permit",
+   "agency": "Wyoming Industrial Siting Council",
+   "action": "Siting permit issued for Cheyenne Prairie station expansion",
+   "status": "Approved",
+   "open": false,
+   "next_date": null,
+   "summary": "Cheyenne's mayor reported in a Nov. 14, 2026 column that the Industrial Siting Council granted a permit to expand Black Hills Energy's Cheyenne Prairie generating facility and awarded the city just over $2 million for construction-period impacts the project does not otherwise mitigate; the column gives no decision date or permit conditions.",
+   "schedule_impact": "Removes a key state siting hurdle for gas capacity meant to serve the Google campus, though the formal order and its conditions were not reviewed.",
+   "source": "Wyoming Tribune Eagle / Laramie Boomerang (Mayor's Minute column)",
+   "url": "https://www.wyomingnews.com/laramieboomerang/opinion/guest_column/mayors-minute-updates-on-water-policy-and-urban-farm-annexation/article_6b19e243-f7be-44ad-a6a8-65e234bf65b2.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "cheyenne-council-udc-construction-water-noise-second-reading-nov-2026",
+   "project_ids": [
+    "google-tembo-cheyenne"
+   ],
+   "scope": "Local area",
+   "date": "2026-11-23",
+   "date_precision": "day",
+   "type": "Zoning & land use",
+   "agency": "Cheyenne City Council",
+   "action": "Construction, noise and data center water rules pass second reading",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": "2026-12-14",
+   "summary": "At its Monday meeting before a Nov. 28 report, the council approved on second reading an amended development-code ordinance (Substitute B) that drops the Planning Commission's decibel table but treats data centers making discernible property-line noise as industrial sites, requires monthly water-use estimates and city potable water for direct evaporative cooling, with committee review on Dec. 7 and a final council vote on Dec. 14.",
+   "schedule_impact": "Not final yet; if adopted, new Cheyenne data center projects would face water-disclosure and noise-classification requirements.",
+   "source": "Wyoming Tribune Eagle (via Yahoo News)",
+   "url": "https://www.yahoo.com/news/politics/articles/cheyenne-advances-construction-regulations-including-181800175.html",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "wy-joint-revenue-data-center-industrial-property-bill-2026-11",
+   "project_ids": [
+    "google-tembo-cheyenne"
+   ],
+   "scope": "State",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "type": "Incentives & tax",
+   "agency": "Wyoming Legislature Joint Revenue Committee",
+   "action": "Committee advances bill taxing large data centers as industrial property",
+   "status": "Filed / pending",
+   "open": true,
+   "next_date": null,
+   "summary": "Wyoming's Joint Revenue Committee voted 13-1 to advance a House bill adding data centers of at least one acre to the definition of industrial property, which is assessed at a higher share of market value than commercial property, starting with the 2028 tax year if enacted; members planned further refinements in December.",
+   "schedule_impact": "No direct construction impact; would raise property-tax costs for large Wyoming data centers from 2028 if passed.",
+   "source": "Cowboy State Daily",
+   "url": "https://cowboystatedaily.com/2026/11/30/wyoming-legislators-advance-bill-to-tax-big-data-centers-like-factories/",
+   "source_kind": "Reported"
+  },
+  {
+   "id": "wy-select-water-declines-data-center-water-limit-bill-2026-11",
+   "project_ids": [
+    "google-tembo-cheyenne"
+   ],
+   "scope": "State",
+   "date": "2026-11-06",
+   "date_precision": "day",
+   "type": "State rule",
+   "agency": "Wyoming Legislature Select Water Committee",
+   "action": "Committee declines to sponsor data center water-use cap bill",
+   "status": "Denied",
+   "open": false,
+   "next_date": null,
+   "summary": "Meeting in Casper, the Select Water Committee voted 8-3 against sponsoring Rep. Ken Chestek's draft 27LSO-0235, which would have capped cooling water at 0.2 liters per kWh for data centers of 5 MW or more and required annual reporting to the State Engineer; individual legislators could still file a version.",
+   "schedule_impact": "No new statewide water limit on data centers for now; existing rules are unchanged.",
+   "source": "Western Water",
+   "url": "https://www.western-water.com/2026/11/12/wyoming-panel-declines-to-sponsor-data-center-water-bill/",
    "source_kind": "Reported"
   }
  ]
